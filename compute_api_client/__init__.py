@@ -31,12 +31,8 @@ __all__ = [
     "JobsApi",
     "LanguagesApi",
     "MembersApi",
-    "PermissionsApi",
     "ProjectsApi",
-    "ReservationsApi",
     "ResultsApi",
-    "TeamsApi",
-    "TransactionsApi",
     "UsersApi",
     "ApiResponse",
     "ApiClient",
@@ -67,7 +63,6 @@ __all__ = [
     "CommitIn",
     "CompilePayload",
     "CompileStage",
-    "Domain",
     "DrainMode",
     "DrainModeIn",
     "File",
@@ -89,7 +84,6 @@ __all__ = [
     "JobStatus",
     "Language",
     "Member",
-    "MemberIn",
     "PageAlgorithm",
     "PageBackend",
     "PageBackendType",
@@ -100,30 +94,16 @@ __all__ = [
     "PageJob",
     "PageLanguage",
     "PageMember",
-    "PagePermission",
-    "PagePermissionGroup",
     "PageProject",
-    "PageReservation",
     "PageResult",
-    "PageTeam",
-    "PageTransaction",
-    "PageUser",
-    "Permission",
-    "PermissionGroup",
     "Project",
     "ProjectIn",
     "ProjectPatch",
     "Queue",
-    "Reservation",
-    "ReservationIn",
     "Result",
     "ResultIn",
     "Role",
     "ShareType",
-    "Team",
-    "Transaction",
-    "User",
-    "UserIn",
     "ValidationError",
     "ValidationErrorLocInner",
 ]
@@ -142,12 +122,8 @@ from compute_api_client.api.health_api import HealthApi as HealthApi
 from compute_api_client.api.jobs_api import JobsApi as JobsApi
 from compute_api_client.api.languages_api import LanguagesApi as LanguagesApi
 from compute_api_client.api.members_api import MembersApi as MembersApi
-from compute_api_client.api.permissions_api import PermissionsApi as PermissionsApi
 from compute_api_client.api.projects_api import ProjectsApi as ProjectsApi
-from compute_api_client.api.reservations_api import ReservationsApi as ReservationsApi
 from compute_api_client.api.results_api import ResultsApi as ResultsApi
-from compute_api_client.api.teams_api import TeamsApi as TeamsApi
-from compute_api_client.api.transactions_api import TransactionsApi as TransactionsApi
 from compute_api_client.api.users_api import UsersApi as UsersApi
 
 # import ApiClient
@@ -182,7 +158,6 @@ from compute_api_client.models.commit import Commit as Commit
 from compute_api_client.models.commit_in import CommitIn as CommitIn
 from compute_api_client.models.compile_payload import CompilePayload as CompilePayload
 from compute_api_client.models.compile_stage import CompileStage as CompileStage
-from compute_api_client.models.domain import Domain as Domain
 from compute_api_client.models.drain_mode import DrainMode as DrainMode
 from compute_api_client.models.drain_mode_in import DrainModeIn as DrainModeIn
 from compute_api_client.models.file import File as File
@@ -204,7 +179,6 @@ from compute_api_client.models.job_patch import JobPatch as JobPatch
 from compute_api_client.models.job_status import JobStatus as JobStatus
 from compute_api_client.models.language import Language as Language
 from compute_api_client.models.member import Member as Member
-from compute_api_client.models.member_in import MemberIn as MemberIn
 from compute_api_client.models.page_algorithm import PageAlgorithm as PageAlgorithm
 from compute_api_client.models.page_backend import PageBackend as PageBackend
 from compute_api_client.models.page_backend_type import PageBackendType as PageBackendType
@@ -215,29 +189,15 @@ from compute_api_client.models.page_file import PageFile as PageFile
 from compute_api_client.models.page_job import PageJob as PageJob
 from compute_api_client.models.page_language import PageLanguage as PageLanguage
 from compute_api_client.models.page_member import PageMember as PageMember
-from compute_api_client.models.page_permission import PagePermission as PagePermission
-from compute_api_client.models.page_permission_group import PagePermissionGroup as PagePermissionGroup
 from compute_api_client.models.page_project import PageProject as PageProject
-from compute_api_client.models.page_reservation import PageReservation as PageReservation
 from compute_api_client.models.page_result import PageResult as PageResult
-from compute_api_client.models.page_team import PageTeam as PageTeam
-from compute_api_client.models.page_transaction import PageTransaction as PageTransaction
-from compute_api_client.models.page_user import PageUser as PageUser
-from compute_api_client.models.permission import Permission as Permission
-from compute_api_client.models.permission_group import PermissionGroup as PermissionGroup
 from compute_api_client.models.project import Project as Project
 from compute_api_client.models.project_in import ProjectIn as ProjectIn
 from compute_api_client.models.project_patch import ProjectPatch as ProjectPatch
 from compute_api_client.models.queue import Queue as Queue
-from compute_api_client.models.reservation import Reservation as Reservation
-from compute_api_client.models.reservation_in import ReservationIn as ReservationIn
 from compute_api_client.models.result import Result as Result
 from compute_api_client.models.result_in import ResultIn as ResultIn
 from compute_api_client.models.role import Role as Role
 from compute_api_client.models.share_type import ShareType as ShareType
-from compute_api_client.models.team import Team as Team
-from compute_api_client.models.transaction import Transaction as Transaction
-from compute_api_client.models.user import User as User
-from compute_api_client.models.user_in import UserIn as UserIn
 from compute_api_client.models.validation_error import ValidationError as ValidationError
 from compute_api_client.models.validation_error_loc_inner import ValidationErrorLocInner as ValidationErrorLocInner

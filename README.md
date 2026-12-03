@@ -117,39 +117,20 @@ All URIs are relative to *http://localhost*
 | _JobsApi_         | [**read_job_jobs_id_get**](compute_api_client/docs/JobsApi.md#read_job_jobs_id_get)                                                                                          | **GET** /jobs/{id}                        | Retrieve job                                        |
 | _JobsApi_         | [**read_jobs_jobs_get**](compute_api_client/docs/JobsApi.md#read_jobs_jobs_get)                                                                                              | **GET** /jobs                             | List jobs                                           |
 | _JobsApi_         | [**update_job_status_jobs_id_patch**](compute_api_client/docs/JobsApi.md#update_job_status_jobs_id_patch)                                                                    | **PATCH** /jobs/{id}                      | Update Job Status                                   |
-| _LanguagesApi_    | [**read_language_languages_id_get**](compute_api_client/docs/LanguagesApi.md#read_language_languages_id_get)                                                                 | **GET** /languages/{id}                   | Retrieve language                                   |
 | _LanguagesApi_    | [**read_languages_languages_get**](compute_api_client/docs/LanguagesApi.md#read_languages_languages_get)                                                                     | **GET** /languages                        | List languages                                      |
-| _MembersApi_      | [**create_member_members_post**](compute_api_client/docs/MembersApi.md#create_member_members_post)                                                                           | **POST** /members                         | Create member                                       |
-| _MembersApi_      | [**delete_member_members_id_delete**](compute_api_client/docs/MembersApi.md#delete_member_members_id_delete)                                                                 | **DELETE** /members/{id}                  | Destroy member                                      |
-| _MembersApi_      | [**read_member_members_id_get**](compute_api_client/docs/MembersApi.md#read_member_members_id_get)                                                                           | **GET** /members/{id}                     | Retrieve member                                     |
 | _MembersApi_      | [**read_members_members_get**](compute_api_client/docs/MembersApi.md#read_members_members_get)                                                                               | **GET** /members                          | List members                                        |
-| _PermissionsApi_  | [**read_permission_group_permission_groups_id_get**](compute_api_client/docs/PermissionsApi.md#read_permission_group_permission_groups_id_get)                               | **GET** /permission_groups/{id}           | Retrieve permission groups                          |
-| _PermissionsApi_  | [**read_permission_groups_permission_groups_get**](compute_api_client/docs/PermissionsApi.md#read_permission_groups_permission_groups_get)                                   | **GET** /permission_groups/               | List permission groups                              |
-| _PermissionsApi_  | [**read_permission_permissions_id_get**](compute_api_client/docs/PermissionsApi.md#read_permission_permissions_id_get)                                                       | **GET** /permissions/{id}                 | Retrieve permissions                                |
-| _PermissionsApi_  | [**read_permissions_permissions_get**](compute_api_client/docs/PermissionsApi.md#read_permissions_permissions_get)                                                           | **GET** /permissions/                     | List permissions                                    |
 | _ProjectsApi_     | [**create_project_projects_post**](compute_api_client/docs/ProjectsApi.md#create_project_projects_post)                                                                      | **POST** /projects                        | Create project                                      |
 | _ProjectsApi_     | [**delete_project_projects_id_delete**](compute_api_client/docs/ProjectsApi.md#delete_project_projects_id_delete)                                                            | **DELETE** /projects/{id}                 | Destroy project                                     |
 | _ProjectsApi_     | [**partial_update_project_projects_id_patch**](compute_api_client/docs/ProjectsApi.md#partial_update_project_projects_id_patch)                                              | **PATCH** /projects/{id}                  | Partially update project                            |
 | _ProjectsApi_     | [**read_project_projects_id_get**](compute_api_client/docs/ProjectsApi.md#read_project_projects_id_get)                                                                      | **GET** /projects/{id}                    | Retrieve project                                    |
 | _ProjectsApi_     | [**read_projects_projects_get**](compute_api_client/docs/ProjectsApi.md#read_projects_projects_get)                                                                          | **GET** /projects                         | List projects                                       |
 | _ProjectsApi_     | [**update_project_projects_id_put**](compute_api_client/docs/ProjectsApi.md#update_project_projects_id_put)                                                                  | **PUT** /projects/{id}                    | Update project                                      |
-| _ReservationsApi_ | [**create_reservation_reservations_post**](compute_api_client/docs/ReservationsApi.md#create_reservation_reservations_post)                                                  | **POST** /reservations                    | Create reservation                                  |
-| _ReservationsApi_ | [**read_reservation_reservations_id_get**](compute_api_client/docs/ReservationsApi.md#read_reservation_reservations_id_get)                                                  | **GET** /reservations/{id}                | Retrieve reservation                                |
-| _ReservationsApi_ | [**read_reservations_reservations_get**](compute_api_client/docs/ReservationsApi.md#read_reservations_reservations_get)                                                      | **GET** /reservations                     | List reservations                                   |
-| _ReservationsApi_ | [**terminate_reservation_reservations_id_terminate_patch**](compute_api_client/docs/ReservationsApi.md#terminate_reservation_reservations_id_terminate_patch)                | **PATCH** /reservations/{id}/terminate    | Terminate reservation                               |
 | _ResultsApi_      | [**create_result_results_post**](compute_api_client/docs/ResultsApi.md#create_result_results_post)                                                                           | **POST** /results                         | Create result                                       |
 | _ResultsApi_      | [**delete_results_by_job_id_results_job_job_id_delete**](compute_api_client/docs/ResultsApi.md#delete_results_by_job_id_results_job_job_id_delete)                           | **DELETE** /results/job/{job_id}          | Delete results by job ID                            |
 | _ResultsApi_      | [**read_result_results_id_get**](compute_api_client/docs/ResultsApi.md#read_result_results_id_get)                                                                           | **GET** /results/{id}                     | Retrieve result                                     |
 | _ResultsApi_      | [**read_results_by_algorithm_id_results_algorithm_algorithm_id_get**](compute_api_client/docs/ResultsApi.md#read_results_by_algorithm_id_results_algorithm_algorithm_id_get) | **GET** /results/algorithm/{algorithm_id} | Retrieve results by algorithm ID                    |
 | _ResultsApi_      | [**read_results_by_job_id_results_job_job_id_get**](compute_api_client/docs/ResultsApi.md#read_results_by_job_id_results_job_job_id_get)                                     | **GET** /results/job/{job_id}             | Retrieve results by job ID                          |
-| _TeamsApi_        | [**read_team_teams_id_get**](compute_api_client/docs/TeamsApi.md#read_team_teams_id_get)                                                                                     | **GET** /teams/{id}                       | Retrieve teams                                      |
-| _TeamsApi_        | [**read_teams_teams_get**](compute_api_client/docs/TeamsApi.md#read_teams_teams_get)                                                                                         | **GET** /teams/                           | List teams                                          |
-| _TransactionsApi_ | [**read_transaction_transactions_id_get**](compute_api_client/docs/TransactionsApi.md#read_transaction_transactions_id_get)                                                  | **GET** /transactions/{id}                | Retrieve transactions                               |
-| _TransactionsApi_ | [**read_transactions_transactions_get**](compute_api_client/docs/TransactionsApi.md#read_transactions_transactions_get)                                                      | **GET** /transactions/                    | List transactions                                   |
-| _UsersApi_        | [**create_user_users_post**](compute_api_client/docs/UsersApi.md#create_user_users_post)                                                                                     | **POST** /users                           | Create user                                         |
 | _UsersApi_        | [**delete_user_users_id_delete**](compute_api_client/docs/UsersApi.md#delete_user_users_id_delete)                                                                           | **DELETE** /users/{id}                    | Destroy user                                        |
-| _UsersApi_        | [**read_user_users_id_get**](compute_api_client/docs/UsersApi.md#read_user_users_id_get)                                                                                     | **GET** /users/{id}                       | Retrieve user                                       |
-| _UsersApi_        | [**read_users_users_get**](compute_api_client/docs/UsersApi.md#read_users_users_get)                                                                                         | **GET** /users                            | List users                                          |
 
 ## Documentation For Models
 
@@ -173,7 +154,6 @@ All URIs are relative to *http://localhost*
 - [CommitIn](compute_api_client/docs/CommitIn.md)
 - [CompilePayload](compute_api_client/docs/CompilePayload.md)
 - [CompileStage](compute_api_client/docs/CompileStage.md)
-- [Domain](compute_api_client/docs/Domain.md)
 - [DrainMode](compute_api_client/docs/DrainMode.md)
 - [DrainModeIn](compute_api_client/docs/DrainModeIn.md)
 - [File](compute_api_client/docs/File.md)
@@ -195,7 +175,6 @@ All URIs are relative to *http://localhost*
 - [JobStatus](compute_api_client/docs/JobStatus.md)
 - [Language](compute_api_client/docs/Language.md)
 - [Member](compute_api_client/docs/Member.md)
-- [MemberIn](compute_api_client/docs/MemberIn.md)
 - [PageAlgorithm](compute_api_client/docs/PageAlgorithm.md)
 - [PageBackend](compute_api_client/docs/PageBackend.md)
 - [PageBackendType](compute_api_client/docs/PageBackendType.md)
@@ -206,30 +185,16 @@ All URIs are relative to *http://localhost*
 - [PageJob](compute_api_client/docs/PageJob.md)
 - [PageLanguage](compute_api_client/docs/PageLanguage.md)
 - [PageMember](compute_api_client/docs/PageMember.md)
-- [PagePermission](compute_api_client/docs/PagePermission.md)
-- [PagePermissionGroup](compute_api_client/docs/PagePermissionGroup.md)
 - [PageProject](compute_api_client/docs/PageProject.md)
-- [PageReservation](compute_api_client/docs/PageReservation.md)
 - [PageResult](compute_api_client/docs/PageResult.md)
-- [PageTeam](compute_api_client/docs/PageTeam.md)
-- [PageTransaction](compute_api_client/docs/PageTransaction.md)
-- [PageUser](compute_api_client/docs/PageUser.md)
-- [Permission](compute_api_client/docs/Permission.md)
-- [PermissionGroup](compute_api_client/docs/PermissionGroup.md)
 - [Project](compute_api_client/docs/Project.md)
 - [ProjectIn](compute_api_client/docs/ProjectIn.md)
 - [ProjectPatch](compute_api_client/docs/ProjectPatch.md)
 - [Queue](compute_api_client/docs/Queue.md)
-- [Reservation](compute_api_client/docs/Reservation.md)
-- [ReservationIn](compute_api_client/docs/ReservationIn.md)
 - [Result](compute_api_client/docs/Result.md)
 - [ResultIn](compute_api_client/docs/ResultIn.md)
 - [Role](compute_api_client/docs/Role.md)
 - [ShareType](compute_api_client/docs/ShareType.md)
-- [Team](compute_api_client/docs/Team.md)
-- [Transaction](compute_api_client/docs/Transaction.md)
-- [User](compute_api_client/docs/User.md)
-- [UserIn](compute_api_client/docs/UserIn.md)
 - [ValidationError](compute_api_client/docs/ValidationError.md)
 - [ValidationErrorLocInner](compute_api_client/docs/ValidationErrorLocInner.md)
 
