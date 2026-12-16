@@ -25,20 +25,20 @@ _config: Configuration | None = None
 def connect() -> None:
     """Set connection configuration for the Quantum Inspire API.
 
-    Call after logging in with the CLI. Will remove old configuration.
+    Call after logging in with the CLI. Will remove old configuration. Connects to the default host, unless overridden
+    by the QI2_DEV_HOST environment variable.
     """
     global _config
     settings = ApiSettings.from_config_file()
+    host = settings.get_host()
+    auth_settings = settings.active_auth_settings
 
-    tokens = settings.auths[settings.default_host].tokens
+    if auth_settings.tokens is None:
+        raise ValueError(f"No access token found for host {host}. Please connect to Quantum Inspire using the CLI.")
 
-    if tokens is None:
-        raise ValueError("No access token found for the default host. Please connect to Quantum Inspire using the CLI.")
-
-    host = settings.default_host
     _config = Configuration(
         host=host,
-        oauth_session=OauthDeviceSession(host, settings, IdentityProvider(settings.auths[host].well_known_endpoint)),
+        oauth_session=OauthDeviceSession(host, settings, IdentityProvider(auth_settings.well_known_endpoint)),
     )
 
 
